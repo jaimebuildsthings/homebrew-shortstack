@@ -1,4 +1,4 @@
-{"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/contents#get-repository-content","status":"404"}# This file is written by the release workflow of jaimebuildsthings/shortstack
+# This file is written by the release workflow of jaimebuildsthings/shortstack
 # from .github/formula/shortstack.rb there. Change it there, not in the tap.
 #
 # Installs the source of shortstack and its command. The apps are built by
@@ -8,8 +8,8 @@ class Shortstack < Formula
   desc "Keyboard shortcuts and window management, built from source on your Mac"
   homepage "https://github.com/jaimebuildsthings/shortstack"
   url "https://github.com/jaimebuildsthings/shortstack.git",
-      tag:      "v0.2.0",
-      revision: "bba55f513c7b99fffc05849d83c9ea1e2f2e8138"
+      tag:      "v0.2.1",
+      revision: "378492f17c80cabea1426229140126879ba12f79"
   license "MIT"
   head "https://github.com/jaimebuildsthings/shortstack.git", branch: "main"
 
