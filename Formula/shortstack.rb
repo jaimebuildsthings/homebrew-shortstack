@@ -8,8 +8,8 @@ class Shortstack < Formula
   desc "Keyboard shortcuts and window management, built from source on your Mac"
   homepage "https://github.com/jaimebuildsthings/shortstack"
   url "https://github.com/jaimebuildsthings/shortstack.git",
-      tag:      "v0.2.1",
-      revision: "378492f17c80cabea1426229140126879ba12f79"
+      tag:      "v0.2.2",
+      revision: "52fb020d7a06fa68f3d54db17d1d4bee4fa88084"
   license "MIT"
   head "https://github.com/jaimebuildsthings/shortstack.git", branch: "main"
 
